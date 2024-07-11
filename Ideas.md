@@ -52,3 +52,6 @@ WIFI:S:my_ssid;T:WPA;P:my_password;;
 QR String to Join Wifi Network:
 curl -d "text" qrcode.show
 (or use Chrome SHARE:  3dots > Save and Share > Create QR Code) 
+
+Shortcut to webpage and or run javascript to make your phone a nodejs server.
+https://www.icloud.com/shortcuts/ccf4a611f14f407d8ef655fd145822ac
