@@ -13,12 +13,12 @@ Potential Commands:
 1. Type stuff on keyboard (applescript): 
 
 
-    tell application "System Events"
-    	keystroke " " using command down
-    	delay 1
-    	keystroke "Profiles"
-    	keystroke return
-    end tell
+> tell application "System Events"
+>      keystroke " " using command down
+>  	delay 1
+> 	keystroke "Profiles"
+> 	keystroke return
+> end tell
 
 
 1. Toggle dark mode (applescript):
