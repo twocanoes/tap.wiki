@@ -12,12 +12,12 @@ Potential Commands:
 1. Set the volume (applescript): set volume 10
 1. Type stuff on keyboard (applescript): 
 
-tell application "System Events"
+`tell application "System Events"
 	keystroke " " using command down
 	delay 1
 	keystroke "Profiles"
 	keystroke return
-end tell
+end tell`
 
 1. Toggle dark mode (applescript):
 tell application "System Events"
