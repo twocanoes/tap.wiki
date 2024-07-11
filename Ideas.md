@@ -32,3 +32,19 @@ end tell
 1. Open garage door
 1. turn off router
 1. accessiblity
+1. Call API how much water 
+1. timer on washer and dryer
+1. Thermostat
+1. Setup workspace (bunches)
+1, pets and medications
+1. datajar (arbitrary persistant data storage
+1. asset intake
+1. tailscale
+1. nfctools
+1. wifi://username:password@ssid
+1. zapier automation
+1. man pages x-man-pages
+1. amazon buy again action
+1. switch audio to home pod
+
+
