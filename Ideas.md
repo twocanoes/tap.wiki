@@ -48,3 +48,7 @@ end tell
 1. switch audio to home pod
 
 
+WIFI:S:my_ssid;T:WPA;P:my_password;;
+QR String to Join Wifi Network:
+curl -d "text" qrcode.show
+(or use Chrome SHARE:  3dots > Save and Share > Create QR Code) 
