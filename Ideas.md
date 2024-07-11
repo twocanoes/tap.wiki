@@ -27,3 +27,8 @@ tell application "System Events"
 	end tell
 end tell
 
+1. Soundboard with RFID tags
+1. Homekit to turn off and on things
+1. Open garage door
+1. turn off router
+1. accessiblity
